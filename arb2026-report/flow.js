@@ -30,6 +30,20 @@
       carry.forEach(c => body.appendChild(c));
       body.appendChild(el);
     }
+    // a section that ends high on its last page gets a photo panel in the space left
+    if (first.dataset.end && body.lastElementChild) {
+      const pr = pg.getBoundingClientRect(), mm = pr.width / 210;
+      const top = body.lastElementChild.getBoundingClientRect().bottom - pr.top + 7 * mm;
+      const bottom = pg.querySelector('.foot').getBoundingClientRect().top - pr.top - 6 * mm;
+      if (bottom - top > 48 * mm) {
+        const d = document.createElement('div');
+        d.className = 'endph';
+        d.style.top = top + 'px'; d.style.height = (bottom - top) + 'px';
+        d.innerHTML = '<img src="assets/ph/' + first.dataset.end + '.jpg" alt=""><i></i>';
+        pg.appendChild(d);
+        await new Promise(r => { const i = d.querySelector('img'); if (i.complete) r(); else i.onload = i.onerror = r; });
+      }
+    }
   }
   document.querySelectorAll('.page').forEach((p, i) => {
     const c = p.querySelector('.pnum'); if (c) c.textContent = String(i + 1);
