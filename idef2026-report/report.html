@@ -35,8 +35,8 @@ em{font-style:normal}
 @media print{html,body{background:#fff}.page{margin:0}}
 
 /* ------------- shared brand bits */
-.chip{display:inline-block;border:.3mm solid var(--blue2);border-radius:20mm;padding:.6mm 3.6mm;color:var(--blue);font-size:7pt;font-weight:800;letter-spacing:.22em;line-height:1.6;background:rgba(255,255,255,.85)}
-.chip.ghost{border-color:var(--ctx);color:var(--ink2)}
+.chip{display:inline-block;color:var(--blue);font-size:7.4pt;font-weight:800;letter-spacing:.22em;line-height:1.6}
+.chip.ghost{color:var(--ink2)}
 .counter{display:block;margin-top:2mm;color:var(--ink);font-weight:800;font-size:9pt;letter-spacing:.08em;text-align:left}
 .glow{display:block;height:1.1mm;width:20mm;border-radius:1mm;background:linear-gradient(270deg,var(--blue),var(--blue2) 60%,#8cc8ff)}
 .glow.big{height:1.5mm;width:30mm}
@@ -80,13 +80,13 @@ h3{font-weight:800;line-height:1.45}
 .finding:after{content:"";position:absolute;inset:0;border-radius:3mm;border:.25mm solid var(--line);pointer-events:none}
 .finding p{font-size:13pt;font-weight:600;line-height:1.6}
 .finding p b{color:var(--blue);font-weight:900}
-.pills{list-style:none;display:flex;gap:2.4mm;margin-top:3.5mm;flex-wrap:wrap}
-.pills li{border:.3mm solid var(--blue2);color:var(--blue);border-radius:20mm;padding:.5mm 4.5mm;font-weight:800;font-size:10pt;background:#fff}
+.pills{list-style:none;display:flex;gap:0 8mm;margin-top:3mm;flex-wrap:wrap}
+.pills li{position:relative;color:var(--blue);font-weight:800;font-size:11pt}
 .msgs{display:grid;grid-template-columns:repeat(3,1fr);gap:3.6mm}
 .msg{background:var(--tint);border:.25mm solid var(--line);border-radius:3mm;padding:4.5mm 4.5mm 4mm;position:relative;border-top:1mm solid var(--blue2)}
 .msg-n{display:block;font-size:22pt;font-weight:900;color:var(--blue);line-height:1}
 .msg h3{font-size:11.2pt;margin:2.4mm 0 1.6mm;color:var(--ink)}
-.tag{display:inline-block;font-size:7.6pt;font-weight:800;color:#fff;background:var(--blue);border-radius:20mm;padding:.2mm 3mm;margin-bottom:2mm}
+.tag{display:block;font-size:7.8pt;font-weight:800;color:var(--blue);margin-bottom:1.4mm}
 .msg p{font-size:9pt;color:var(--ink2);line-height:1.6}
 .days{display:grid;grid-template-columns:38mm 1fr;margin-top:5mm;border-radius:3mm;overflow:hidden;border:.25mm solid var(--line)}
 .days-h{background:var(--tint2);color:var(--ink);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:4mm 2mm;text-align:center;border-left:.25mm solid var(--line)}
@@ -130,7 +130,7 @@ h3{font-weight:800;line-height:1.45}
 .hb-range{position:absolute;left:0;top:0;bottom:0;background:rgba(255,255,255,.5);border-radius:1mm 0 0 1mm}
 .hb-v{font-weight:800;font-size:9pt;color:var(--ink);white-space:nowrap}
 .hb.hl .hb-v{color:var(--blue)}
-.hb-na{font-weight:800;font-size:8.6pt;color:var(--blue);border:.25mm solid var(--blue);border-radius:1mm;padding:0 2.4mm;line-height:4.4mm}
+.hb-na{font-weight:800;font-size:8.6pt;color:var(--blue)}
 .fig-row{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm;margin-top:4.5mm}
 .tile{border-top:.6mm solid var(--ctx);padding-top:2mm}
 .tile.hl{border-top-color:var(--blue)}
@@ -179,8 +179,8 @@ h3{font-weight:800;line-height:1.45}
 .tbl td b{font-weight:700}
 .partners td:first-child{width:23mm}
 .partners td:last-child{width:66mm;color:var(--ink2)}
-.cat{display:inline-block;white-space:nowrap;font-size:7.2pt;font-weight:800;color:var(--blue);border:.25mm solid rgba(11,95,208,.5);border-radius:20mm;padding:0 2.4mm;line-height:1.7;background:#fff}
-.todo{color:var(--mute);border:.25mm dashed var(--ctx);border-radius:1mm;padding:0 2mm;font-weight:700}
+.cat{display:inline-block;white-space:nowrap;font-size:7.8pt;font-weight:800;color:var(--blue)}
+.todo{color:var(--mute);font-weight:700}
 
 /* ------------- recommendations */
 .tl-box{background:var(--tint);border:.25mm solid var(--line);border-radius:3mm;padding:3.6mm 5mm 4mm;margin-bottom:4mm}
@@ -192,7 +192,7 @@ h3{font-weight:800;line-height:1.45}
 .tl li:before{content:"";position:absolute;top:1.25mm;right:0;left:0;height:.5mm;background:linear-gradient(270deg,var(--blue2),var(--blue))}
 .tl li:after{content:"";position:absolute;top:0;right:0;width:3mm;height:3mm;border-radius:50%;background:#fff;box-shadow:0 0 0 .6mm var(--blue)}
 .tl b{font-size:8.6pt;color:var(--blue);font-weight:900;margin-bottom:.4mm}
-.tl li>span{font-size:7.5pt;font-weight:700;background:#fff;border:.25mm solid var(--line);border-radius:1.2mm;padding:.2mm 1.8mm;line-height:1.55}
+.tl li>span{font-size:7.8pt;font-weight:700;line-height:1.5;color:var(--ink)}
 .rec{display:grid;grid-template-columns:19mm 1fr;border:.25mm solid var(--line);border-radius:3mm;overflow:hidden;margin-bottom:3.3mm;break-inside:avoid}
 .rec-n{background:var(--tint);display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding-top:4.5mm;gap:1.4mm;border-left:.25mm solid var(--line);border-right:1mm solid var(--blue)}
 .rec-n b{font-size:20pt;font-weight:900;color:var(--blue);line-height:1}
@@ -200,7 +200,7 @@ h3{font-weight:800;line-height:1.45}
 .rec-b{padding:2.8mm 5mm 3mm}
 .rec-top{display:flex;justify-content:space-between;align-items:center;gap:3mm}
 .rec-top h3{font-size:12pt;font-weight:900;color:var(--ink)}
-.hz{flex:none;font-size:7.6pt;font-weight:800;color:#fff;background:var(--blue);border-radius:20mm;padding:.3mm 3mm;white-space:nowrap}
+.hz{flex:none;font-size:8pt;font-weight:800;color:var(--blue);white-space:nowrap}
 .rec-t{font-size:9.8pt;font-weight:700;color:var(--blue);margin:1.1mm 0 2.2mm;line-height:1.6}
 .rec-g{display:grid;grid-template-columns:1.1fr 1.12fr .8fr;gap:4mm}
 .rec-g div>span{display:block;font-size:7.2pt;font-weight:800;color:var(--mute);border-top:.5mm solid var(--tint2);padding-top:1mm;margin-bottom:.6mm;letter-spacing:.02em}
@@ -248,7 +248,7 @@ h3{font-weight:800;line-height:1.45}
 .body>.sess-h:first-child{margin-top:0}
 .sess-h.cont h3:after{content:" (تتمة)";color:var(--mute);font-weight:700}
 .sp+.note{margin-top:4mm}
-.sess-h i{flex:none;font-style:normal;font-weight:900;font-size:8.4pt;color:#fff;background:var(--blue);border-radius:20mm;padding:.4mm 3.4mm}
+.sess-h i{flex:none;font-style:normal;font-weight:900;font-size:9pt;color:var(--blue);padding-left:3mm;border-left:.3mm solid var(--ctx);line-height:1.3}
 .sess-h h3{font-size:10.4pt;font-weight:900;color:var(--ink);line-height:1.45}
 .sp{display:grid;grid-template-columns:44mm 1fr;gap:5mm;padding:2.2mm 0;border-bottom:.25mm solid var(--line);break-inside:avoid}
 .sp:last-child{border-bottom:0}
@@ -277,7 +277,7 @@ h3{font-weight:800;line-height:1.45}
 .cov-name{font-size:15pt;font-weight:800;line-height:1.5}
 .cov-name b{color:var(--blue);font-weight:900}
 .cov-slogan{display:inline-block;margin-top:4mm;font-size:12pt;font-weight:700;color:var(--ink2);border-right:.8mm solid var(--blue2);padding:1mm 4mm 1mm 0}
-.cov-strip{position:absolute;right:16mm;left:16mm;bottom:15mm;display:grid;grid-template-columns:1.25fr 1fr 1fr;background:rgba(255,255,255,.94);border:.3mm solid var(--line);border-top:1mm solid var(--blue);border-radius:3mm;overflow:hidden}
+.cov-strip{position:absolute;right:16mm;left:16mm;bottom:15mm;display:grid;grid-template-columns:1.25fr 1fr;background:rgba(255,255,255,.94);border:.3mm solid var(--line);border-top:1mm solid var(--blue);border-radius:3mm;overflow:hidden}
 .cov-strip div{padding:4mm 5mm;border-left:.25mm solid var(--line)}
 .cov-strip div:last-child{border-left:0}
 .cov-strip small{display:block;color:var(--blue);font-size:7.6pt;font-weight:800;letter-spacing:.04em}
@@ -333,11 +333,12 @@ h3{font-weight:800;line-height:1.45}
 .tl li>span{font-size:7.8pt}
 .com b small{display:block;font-size:7.6pt;color:var(--mute);font-weight:600;margin-top:.4mm}
 .com p{font-size:9.6pt}
+.pills li+li:before{content:"";position:absolute;right:-4.7mm;top:50%;width:1.5mm;height:1.5mm;background:var(--ctx);transform:translateY(-50%) rotate(45deg)}
 </style></head><body>
 <section class="page cover">
   <div class="cov-bg"></div><div class="cov-shade"></div>
   <div class="cov-top">
-    <img class="cov-logo" src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي – النسخة الثالثة 2026">
+    <img class="cov-logo" src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي – النسخة الثالثة 2026">
     <div class="cov-chips"><span class="chip" dir="ltr">FINAL REPORT</span><span class="chip ghost" dir="ltr">3RD EDITION · 2026</span></div>
   </div>
   <div class="cov-title">
@@ -349,12 +350,11 @@ h3{font-weight:800;line-height:1.45}
   <div class="cov-strip">
     <div><small>التاريخ</small><b>الاثنين 7 كانون الأول 2026</b></div>
     <div><small>المكان</small><b>بغداد – المحطة</b></div>
-    <div><small>المخرجات</small><b>8 توصيات · 3 رسائل</b></div>
   </div>
 </section><section class="page "><header class="hero">
   <div class="hero-bg" style="background-image:url(assets/de_bg2_light.jpg);background-position:center 70%"></div>
   <div class="hero-shade"></div>
-  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
     <div class="hero-meta"><span class="chip" dir="ltr">EXECUTIVE SUMMARY</span><span class="counter" dir="ltr">02 / 13</span></div></div>
   <h1 class="hero-h"><span>ملخص</span><em>تنفيذي</em></h1>
   <i class="glow"></i>
@@ -389,7 +389,7 @@ h3{font-weight:800;line-height:1.45}
 <b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section><section class="page "><header class="hero">
   <div class="hero-bg" style="background-image:url(assets/de_bg5_light.jpg);background-position:center 72%"></div>
   <div class="hero-shade"></div>
-  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
     <div class="hero-meta"><span class="chip" dir="ltr">ABOUT THE FORUM</span><span class="counter" dir="ltr">03 / 13</span></div></div>
   <h1 class="hero-h"><span>مقدمة عن المنتدى</span><em>وأهميته</em></h1>
   <i class="glow"></i>
@@ -418,7 +418,7 @@ h3{font-weight:800;line-height:1.45}
 <b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section><section class="page "><header class="hero">
   <div class="hero-bg flip" style="background-image:url(assets/de_bg1_light.jpg);background-position:center 80%"></div>
   <div class="hero-shade"></div>
-  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
     <div class="hero-meta"><span class="chip" dir="ltr">BY THE NUMBERS</span><span class="counter" dir="ltr">04 / 13</span></div></div>
   <h1 class="hero-h"><span>المنتدى</span><em>بالأرقام</em></h1><p class="hero-sub">أرقام ذكرها المتحدثون، منسوبة إلى قائليها كما وردت، ولم تُدقَّق مع مصادر رسمية.</p>
   <i class="glow"></i>
@@ -436,7 +436,7 @@ h3{font-weight:800;line-height:1.45}
 <b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section><section class="page "><header class="hero">
   <div class="hero-bg flip" style="background-image:url(assets/de_bg7_light.jpg);background-position:center 66%"></div>
   <div class="hero-shade"></div>
-  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
     <div class="hero-meta"><span class="chip" dir="ltr">PARTNERS</span><span class="counter" dir="ltr">05 / 13</span></div></div>
   <h1 class="hero-h"><span>الشركاء</span><em>والجهات الداعمة</em></h1>
   <i class="glow"></i>
@@ -447,7 +447,7 @@ h3{font-weight:800;line-height:1.45}
 <b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section><section class="page "><header class="hero">
   <div class="hero-bg" style="background-image:url(assets/de_bg3_light.jpg);background-position:center 76%"></div>
   <div class="hero-shade"></div>
-  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
     <div class="hero-meta"><span class="chip" dir="ltr">RECOMMENDATIONS</span><span class="counter" dir="ltr">06 / 13</span></div></div>
   <h1 class="hero-h"><span>التوصيات</span><em>الرئيسة</em></h1>
   <i class="glow"></i>
@@ -480,7 +480,7 @@ h3{font-weight:800;line-height:1.45}
       <div><span>المؤشر</span><p>كل مشروع مدرج على جدول أعمال البرلمان ومقروء.</p></div>
     </div>
   </div></article></div><footer class="foot"><span>التقرير الختامي وبيان التوصيات · منتدى الاقتصاد الرقمي العراقي الثالث</span>
-<b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section><section class="page "><header class="slim"><img src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+<b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section><section class="page "><header class="slim"><img src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
   <div class="hero-meta"><span class="chip" dir="ltr">RECOMMENDATIONS</span><span class="counter" dir="ltr">07 / 13</span></div></header><div class="body"><article class="rec">
   <div class="rec-n"><b dir="ltr">03</b><span>الرسالة 2</span></div>
   <div class="rec-b">
@@ -532,7 +532,7 @@ h3{font-weight:800;line-height:1.45}
       <div><span>المؤشر</span><p>نشر اللوحة سنوياً وتقرير تقدّم نصف سنوي.</p></div>
     </div>
   </div></article></div><footer class="foot"><span>التقرير الختامي وبيان التوصيات · منتدى الاقتصاد الرقمي العراقي الثالث</span>
-<b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section><section class="page "><header class="slim"><img src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+<b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section><section class="page "><header class="slim"><img src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
   <div class="hero-meta"><span class="chip" dir="ltr">RECOMMENDATIONS</span><span class="counter" dir="ltr">08 / 13</span></div></header><div class="body"><article class="rec">
   <div class="rec-n"><b dir="ltr">08</b><span>الرسالة 2</span></div>
   <div class="rec-b">
@@ -548,7 +548,7 @@ h3{font-weight:800;line-height:1.45}
 <b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section><section class="page "><header class="hero">
   <div class="hero-bg flip" style="background-image:url(assets/de_bg6_light.jpg);background-position:center 72%"></div>
   <div class="hero-shade"></div>
-  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
     <div class="hero-meta"><span class="chip" dir="ltr">CALL TO ACTION</span><span class="counter" dir="ltr">09 / 13</span></div></div>
   <h1 class="hero-h"><span>ماذا نطلب</span><em>من كل جهة</em></h1>
   <i class="glow"></i>
@@ -556,7 +556,7 @@ h3{font-weight:800;line-height:1.45}
 <b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section><section class="page "><header class="hero">
   <div class="hero-bg flip" style="background-image:url(assets/de_bg2_light.jpg);background-position:center 72%"></div>
   <div class="hero-shade"></div>
-  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
     <div class="hero-meta"><span class="chip" dir="ltr">COMMITMENTS</span><span class="counter" dir="ltr">10 / 13</span></div></div>
   <h1 class="hero-h"><span>تعهدات المتحدثين</span><em>المعلنة</em></h1>
   <i class="glow"></i>
@@ -568,7 +568,7 @@ h3{font-weight:800;line-height:1.45}
 <b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section><section class="page "><header class="hero">
   <div class="hero-bg" style="background-image:url(assets/de_bg1_light.jpg);background-position:center 82%"></div>
   <div class="hero-shade"></div>
-  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
     <div class="hero-meta"><span class="chip" dir="ltr">FOLLOW-UP</span><span class="counter" dir="ltr">11 / 13</span></div></div>
   <h1 class="hero-h"><span>آلية المتابعة</span><em>والاستدامة</em></h1>
   <i class="glow"></i>
@@ -580,19 +580,19 @@ h3{font-weight:800;line-height:1.45}
 <b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section><section class="page flow-first"><header class="hero">
   <div class="hero-bg flip" style="background-image:url(assets/de_bg4_light.jpg);background-position:center 76%"></div>
   <div class="hero-shade"></div>
-  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
     <div class="hero-meta"><span class="chip" dir="ltr">APPENDIX · SPEAKERS</span><span class="counter" dir="ltr">12 / 13</span></div></div>
   <h1 class="hero-h"><span>ملحق:</span><em>خلاصة المتحدثين</em></h1>
   <i class="glow"></i>
 </header><div class="body"></div><footer class="foot"><span>التقرير الختامي وبيان التوصيات · منتدى الاقتصاد الرقمي العراقي الثالث</span>
 <b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section>
 <template id="appx-blocks"><div class="sess-h" data-s="1"><i>أولاً</i><h3>الجلسة الافتتاحية والكلمات الرئيسة</h3></div><div class="sp" data-s="1"><div class="sp-n"><b>أ. أحمد الياسري</b><span>الأمين العام لغرفة التجارة الدولية – العراق</span></div><p>أكد أن نجاح المنتديات لا يُقاس بعدد المشاركين بل بتحويل التوصيات إلى سياسات. ذكّر بـ 32 توصية من النسختين السابقتين سُلّمت للوزارة، وأعلن إطلاق اللجنة الوطنية العراقية للاقتصاد الرقمي المرتبطة بلجان غرفة التجارة الدولية في أكثر من 100 دولة، والسعي إلى خارطة طريق وطنية للاقتصاد الرقمي 2027–2030، داعياً إلى الانتقال من استهلاك التكنولوجيا إلى إنتاجها.</p></div><div class="sp" data-s="1"><div class="sp-n"><b>م. محمد صاحب الدراجي</b><span>وزير الاقتصاد الرقمي والحوكمة</span></div><p>قال إن الوزارة حاجة ضرورية لا ترف سياسي، وأن تأسيسها جاء بعد دراسة استمرت نحو 17–18 شهراً، وأن مشكلتها تشتّت القرار. أعلن أولوياته: مقاومة التغيير، ثم بناء المؤسسة، ثم المشاريع (ومنها التطبيق الشامل <span dir="ltr">Iraq Pass</span>)، وهدف «صفر نقد» لتقليل الفساد ومشاكل السيولة، ونقاشات الدينار الرقمي. وشدد على أن الوزارة لا تعمل من دون القطاع الخاص، ونفى أنها تتجاوز اختصاصات أحد.</p></div><div class="sp" data-s="1"><div class="sp-n"><b>د. مالك الدريعي</b><span>مدير عام دائرة تطوير القطاع الخاص، وزارة التجارة</span></div><p>رسم المسافة بين اتصال رقمي واسع (نحو 83% بحسب عرضه، و81% بحسب الاتحاد الدولي للاتصالات) وشمول مالي ضعيف (30%)، وعرض أرقام المدفوعات الإلكترونية والتحول الحكومي، واقترح حلولاً لتحديات أربعة: «ولادة رقمية واحدة» للمشروع، حوافز قبل الإلزام، تعزيز الثقة بتشريعات حماية البيانات والمستهلك، وتدريب عملي للمشروعات الصغيرة. ودعا إلى مؤشر وطني لرقمنة القطاع الخاص.</p></div><div class="sp" data-s="1"><div class="sp-n"><b>أ. صلاح الغول</b><span>الأمين العام للاتحاد العربي للاقتصاد الرقمي (عبر الاتصال المرئي)</span></div><p>عرض نتائج المؤشر العربي للاقتصاد الرقمي 2026: متوسط عربي 44 من 100 مقابل 81 لدول المقارنة، وارتفاع درجة العراق من 28.3 إلى 32.38 مع بقائه في المرتبة 14 عربياً. أشار إلى الفرص: مراكز البيانات والحوسبة السحابية والذكاء الاصطناعي في الطاقة والزراعة والصناعة، وأعلن استعداد الاتحاد لدعم الدراسات ونقل الخبرات.</p></div><div class="sess-h" data-s="2"><i>ثانياً</i><h3>الجلسة الحوارية الأولى – مرتكزات الاقتصاد الرقمي: البنية التحتية والسيادة والحوكمة والأطر التشريعية</h3></div><div class="sp" data-s="2"><div class="sp-n"><b>د. مازن سمير الحكيم</b><span>رئيس منظمة سيپار (محاور)</span></div><p>أدار الحوار حول دور التشريع والتنظيم والبنية التحتية ومؤشرات القياس، وطلب في الختام تلخيص التوصيات.</p></div><div class="sp" data-s="2"><div class="sp-n"><b>د. مها العلواني</b><span>النائب الأول لرئيس لجنة النقل والاتصالات والإعلام والحوكمة، مجلس النواب</span></div><p>قالت إن النقص التشريعي كبير: قانون الجرائم المعلوماتية قُرئ قراءة أولى، وقانون المعلوماتية والاتصالات متوقف بانتظار قانون الوزارة، وقانون الأمن السيبراني قيد الإعداد. أكدت أن العراق لم يمتلك تحولاً رقمياً حقيقياً بعد لغياب قاعدة بيانات ومركز بيانات وطني، وأن الذكاء الاصطناعي هو «المستوى الأخير» الذي يتطلب بيانات دقيقة. نبّهت إلى الأمية الرقمية وفجوة الثقة الناجمة عن الصفحات الوهمية، وطالبت وزارة التجارة بإعلان العقوبات الرادعة، ودعت الهيأة إلى مراعاة الاختصاصات الدستورية عند إعداد اللوائح.</p></div><div class="sp" data-s="2"><div class="sp-n"><b>د. أوس مجيد غالب</b><span>عضو مجلس المفوضين، هيأة الإعلام والاتصالات</span></div><p>قال إن الهيأة تعمل بالأمر (65) وهو من أنضج التشريعات في المنطقة، ولها ثلاثة مسارات: رقابة وتنظيم حالياً، ونمو وابتكار مستقبلاً، وتكامل مؤسسي. أنجزت أكثر من 90% من لوائح الموازنة الثلاثية، وتأخرت لائحة ضريبة السوشيال ميديا لتعارضها مع صلاحيات المالية، ولائحة الذكاء الاصطناعي في استشارة عامة، ولائحة التطبيقات الذكية قريبة الإقرار. ومؤشرات القياس عنده: البنية التحتية، السوق والاستثمار، والحوكمة المرنة التي توازن حقوق المستهلك والمستثمر والدولة.</p></div><div class="sp" data-s="2"><div class="sp-n"><b>د. عمار محمد نوري</b><span>مدير عام دائرة التخطيط والمتابعة، وزارة الاتصالات</span></div><p>عرض إنجازات البنية التحتية: خطوط الألياف الضوئية من 1.5 إلى 5 ملايين، والسعات الدولية من 6.5 إلى 8.5 تيرابت، وأول مركز بيانات <span dir="ltr">Tier III</span> في الكرخ مع مركز ثانٍ قريباً في الرصافة. وشرح أن الاتصال لا يكفي، وأن التحول الحقيقي يحتاج منظومة بنية رقمية عامة: هوية رقمية ومنصة تبادل بيانات وتوقيع إلكتروني. وذكر أن مؤشر IDI ارتفع من 69 إلى 79.</p></div><div class="sp" data-s="2"><div class="sp-n"><b>أ. أحمد قبيل</b><span>الدائرة القانونية، وزارة التجارة</span></div><p>شرح نظام تنظيم التجارة الإلكترونية رقم (4) لسنة 2025 وضوابط الوزارة رقم (3)، وهما يشملان كل ممارس لنشاط تجاري إلكتروني. أطلقت الوزارة منصة التاجر الإلكتروني لإجازة الممارسة، والنظام يفرض عقوبات ويستند إلى قانون العقوبات في حالات الغش. وما زال النظام فتياً، وتنفّذه الوزارة بالتنسيق مع البريد والمنافذ والضرائب وهيأة الإعلام والاتصالات.</p></div><div class="sess-h" data-s="3"><i>ثالثاً</i><h3>الجلسة الخاصة – استراتيجية الاقتصاد الرقمي في العراق</h3></div><div class="sp" data-s="3"><div class="sp-n"><b>د. عبد الرحمن المشهداني</b><span>رئيس قسم الاقتصاد الرقمي، الجامعة العراقية (محاور)</span></div><p>رحّب بتأسيس الوزارة، وأشار إلى مقاومة التغيير داخل المؤسسات، وطرح على الوزير أربعة محاور: رؤية العقد القادم واستمراريتها مع تغير الحكومات، وتداخل الصلاحيات، والقطاع غير المنظم، والشراكة مع القطاع الخاص.</p></div><div class="sp" data-s="3"><div class="sp-n"><b>م. محمد صاحب الدراجي</b><span>وزير الاقتصاد الرقمي والحوكمة</span></div><p>أكد الشرعية الدستورية للوزارة (المادة 80، قرارا مجلس الوزراء 590 و95)، وعرض مهامها التسع ودور كل جهة (الهيئة منظّم ومُرخّص، الاتصالات مالكة للبنية، الداخلية مسؤولة عن التحقق، والوزارة تبني الهوية الموحدة و<span dir="ltr">Iraq Pass</span>). وقال إن عمر الوزارة نحو 3 أسابيع وأن أول 100 يوم تُوجّه لمواجهة مقاومة التغيير، وأن الوزارة ستكون منظّماً ومراقباً والقطاع الخاص هو المنفّذ. واستشهد بمبدأ «لا تُؤتمت إجراءً سيئاً» وأعلن لجنة مشتركة مع الهيأة لضبط هوية الأجهزة الداخلة للعراق.</p></div><div class="sp" data-s="3"><div class="sp-n"><b>د. منتصر العنبكي</b><span>الجامعة الماليزية، بغداد (مداخلة)</span></div><p>دعا إلى الاستفادة من التجربة الماليزية وتفعيل الحاضنات والمسرعات وحدائق العلوم في الجامعات. رد الوزير بالإشادة بطلبة كلية الذكاء الاصطناعي بجامعة بغداد وبالتوجه لمذكرة تفاهم لاحتضان مشاريعهم.</p></div><div class="sp" data-s="3"><div class="sp-n"><b>أ. عادل العميري</b><span>خبير استراتيجي، شركة زين (مداخلة)</span></div><p>سأل عن قياس الأثر الفعلي للاستراتيجية بعيداً عن تعداد الخدمات المؤتمتة، وأجاب الوزير أن المعيار هو تبسيط الإجراءات وجودة الخدمة للمواطن.</p></div><div class="sp" data-s="3"><div class="sp-n"><b>مداخلات أخرى</b><span>رائدة من القطاع الخاص، أ. مالك، مداخلة عن الضمانات السيادية، د. محمد البياتي – مجلس الخدمة العامة الاتحادي</span></div><p>شركة خاصة أبدت استعدادها للتعاون مع الوزارة؛ وسؤال عن قدرة الدولة على حجب الحسابات المخالفة (اختصاص الهيأة)؛ وسؤال عن تطبيق الضمانات السيادية لجذب استثمارات الذكاء الاصطناعي ومراكز البيانات (قيد النقاش لإدراجها في الموازنة)؛ واستعداد مجلس الخدمة العامة لاستحداث مديريات ودوائر تغطي مهام الوزارة.</p></div><div class="sess-h" data-s="4"><i>رابعاً</i><h3>الجلسة الحوارية الثانية – رأس المال البشري والاستثمار والابتكار</h3></div><div class="sp" data-s="4"><div class="sp-n"><b>أ. علي الحلي</b><span>محاور</span></div><p>حدّد ثلاثة محاور للنقاش، وشدّد على أن المهارات التطبيقية أهم من الشهادات، وأشار إلى أن نسبة الأمية في العراق نحو 37%.</p></div><div class="sp" data-s="4"><div class="sp-n"><b>د. علي كامل خيرالله</b><span></span></div><p>عرض ركائز جذب المستثمر، وأشار إلى أن أكثر من 60% من السكان دون الأربعين، وأن عدد أقسام الأمن السيبراني والذكاء الاصطناعي في الجامعات ارتفع من 5 إلى نحو 125 قسماً. وعدّ التشريعات وتداخل الصلاحيات أكبر العوائق أمام الاستثمار.</p></div><div class="sp" data-s="4"><div class="sp-n"><b>أ.د. سهى محمد هادي</b><span></span></div><p>ركّزت على رأس المال البشري والبحث التطبيقي، وذكرت وجود 8 مجموعات بيانات وطنية، وأشارت إلى غياب قوانين الملكية الفكرية وغياب مركز بيانات وطني يحتضن هذه الجهود.</p></div><div class="sp" data-s="4"><div class="sp-n"><b>ماريانا غونزاليس</b><span>مشروع <span dir="ltr">ProDIGI</span> (GIZ)</span></div><p>قدّمت مقاربة «المنظومة المتكاملة» للابتكار، وعرضت برنامجي «مهارة» و«تمكين» لبناء المهارات ودعم الشركات الناشئة، وأكدت أهمية محو الأمية في الذكاء الاصطناعي.</p></div><div class="sp" data-s="4"><div class="sp-n"><b>م. أحمد عزالدين</b><span>مركز التدريب (مايكروسوفت) – مداخلة</span></div><p>اقترح بوابة تربط البحث الأكاديمي بالصناعة، وتنظيف البيانات الوطنية وتهيئتها، ومواءمة المناهج مع احتياجات سوق العمل.</p></div><div class="sess-h" data-s="5"><i>خامساً</i><h3>المشاركات الدولية عبر الإنترنت</h3></div><div class="sp" data-s="5"><div class="sp-n"><b>كريم عبد الغني</b><span>الاتحاد الدولي للاتصالات (ITU)، المكتب الإقليمي العربي</span></div><p>ارتفعت نسبة مستخدمي الإنترنت في العراق من 44% (2019) إلى 65% (2021) ثم 81% (2024). عرض ركائز البيئة التمكينية للتحول الرقمي، ونبّه إلى مؤتمر المندوبين المفوضين في الدوحة (9–27 تشرين الثاني 2026) وقراراته ذات الصلة بالتحول الرقمي والمرونة. وذكر انتخاب عادل درويش نائباً للأمين العام، وأبدى استعداد الاتحاد لتعاون أوثق مع العراق.</p></div><div class="sp" data-s="5"><div class="sp-n"><b>باميلا مار</b><span>غرفة التجارة الدولية، مبادرة التجارة الرقمية (<span dir="ltr">ICC DSI</span>)</span></div><p>حدّدت ثلاثة تحديات (قانونية وتقنية وبشرية). وأشارت إلى زخم القانون النموذجي للسجلات القابلة للتحويل إلكترونياً (<span dir="ltr">MLETR</span>): اعتمدته 13 ولاية قضائية، وتعهدت به نحو 20–30، وتغطي ما يقارب 65% من الصادرات العالمية، مع توافق الصين على بوليصة الشحن. وعرضت تحليل الفجوات القانونية للعراق.</p></div><div class="sp" data-s="5"><div class="sp-n"><b>أيمن غنيم</b><span>الاتحاد العربي للاقتصاد الرقمي</span></div><p>طرح مفهوم السيادة الحاسوبية: ارتفعت القدرة العالمية لمراكز البيانات من 59 غيغاواط (2020) إلى 114 (2025) وتُقدَّر بـ 202 (2030) و315 (2035). المتوسط العالمي 14 ميغاواط لكل مليون نسمة، والإمارات 32–35، وعيّنة من 13 دولة عربية 2–2.7. ورأى أن للعراق ميزة في الطاقة والموقع، وعرض مبادرة «مدار» (بالتعاون مع الجامعة العربية والإسكوا والمنظمة العربية لتكنولوجيات الاتصال والمعلومات) لمشاريع قابلة للتمويل بالشراكة دون تحميل الموازنة.</p></div><p class="note">ملاحظة: الخلاصات أعلاه معدّة من نصوص الكلمات والجلسات والعروض التي زوّدت بها إدارة المنتدى، وتُنسب فيها الأرقام إلى قائليها كما وردت، ولم تُدقَّق مع مصادر رسمية.</p><h2 class="keep">المصادر</h2><div class="src-li">كلمات وجلسات وعروض المنتدى (7 كانون الأول 2026) كما زوّدتها إدارة المنتدى.</div><div class="src-li">محمد جمال، مقال في <span dir="ltr">Chatham House – Kalam</span> (31 تشرين الأول 2025): مؤشرات الشباب والبطالة وتمويل الشركات الناشئة في العراق.</div><div class="src-li">شفق نيوز (11 تموز 2024): افتتاح فرع غرفة التجارة الدولية – العراق.</div><div class="src-li">وكالة الأنباء العراقية (واع)، 6 تشرين الثاني 2026: وزير الاقتصاد الرقمي يعلن قرب إطلاق تطبيق «عراق باس» لربط المؤسسات الحكومية في منصة واحدة. <span class="url" dir="ltr">https://ina.iq/ar/local/278544-.html</span></div></template>
-<template id="slim-tpl"><section class="page"><header class="slim"><img src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+<template id="slim-tpl"><section class="page"><header class="slim"><img src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
   <div class="hero-meta"><span class="chip" dir="ltr">APPENDIX · SPEAKERS</span><span class="counter" dir="ltr">12 / 13</span></div></header><div class="body"></div><footer class="foot"><span>التقرير الختامي وبيان التوصيات · منتدى الاقتصاد الرقمي العراقي الثالث</span>
 <b dir="ltr">IRAQI DIGITAL ECONOMY FORUM · IDEF 2026</b></footer></section></template><section class="page back">
   <div class="back-bg"></div><div class="back-shade"></div>
   <div class="back-c">
-    <img src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+    <img src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
     <i class="glow big"></i>
     <p class="back-s">الاقتصاد الرقمي<br><em>نحو اقتصاد الذكاء الاصطناعي</em></p>
     <p class="back-k" dir="ltr">IRAQI DIGITAL ECONOMY FORUM · 3RD EDITION · BAGHDAD 2026</p>

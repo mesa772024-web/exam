@@ -18,14 +18,14 @@ def hero(img, kicker, t1, t2, pos="center 78%", flip=False, sub=""):
     return f'''<header class="hero">
   <div class="hero-bg{f}" style="background-image:url(assets/{img.replace(".jpg","_light.jpg")});background-position:{pos}"></div>
   <div class="hero-shade"></div>
-  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+  <div class="hero-top"><img class="hero-logo" src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
     <div class="hero-meta">{chip(kicker)}<span class="counter" dir="ltr">@@N@@</span></div></div>
   <h1 class="hero-h"><span>{t1}</span><em>{t2}</em></h1>{s}
   <i class="glow"></i>
 </header>'''
 
 def slim(kicker):
-    return f'''<header class="slim"><img src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+    return f'''<header class="slim"><img src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
   <div class="hero-meta">{chip(kicker)}<span class="counter" dir="ltr">@@N@@</span></div></header>'''
 
 FOOT = '''<footer class="foot"><span>التقرير الختامي وبيان التوصيات · منتدى الاقتصاد الرقمي العراقي الثالث</span>
@@ -45,7 +45,7 @@ def note(t):
 PAGES.append(("cover", '''<section class="page cover">
   <div class="cov-bg"></div><div class="cov-shade"></div>
   <div class="cov-top">
-    <img class="cov-logo" src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي – النسخة الثالثة 2026">
+    <img class="cov-logo" src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي – النسخة الثالثة 2026">
     <div class="cov-chips"><span class="chip" dir="ltr">FINAL REPORT</span><span class="chip ghost" dir="ltr">3RD EDITION · 2026</span></div>
   </div>
   <div class="cov-title">
@@ -57,7 +57,6 @@ PAGES.append(("cover", '''<section class="page cover">
   <div class="cov-strip">
     <div><small>التاريخ</small><b>الاثنين 7 كانون الأول 2026</b></div>
     <div><small>المكان</small><b>بغداد – المحطة</b></div>
-    <div><small>المخرجات</small><b>8 توصيات · 3 رسائل</b></div>
   </div>
 </section>'''))
 
@@ -495,7 +494,7 @@ PAGES.append(("flow", f'''<section class="page flow-first">{first}<div class="bo
 PAGES.append(("cover", '''<section class="page back">
   <div class="back-bg"></div><div class="back-shade"></div>
   <div class="back-c">
-    <img src="assets/forum_logo_light.png" alt="منتدى الاقتصاد الرقمي العراقي">
+    <img src="assets/forum_logo_flat.png" alt="منتدى الاقتصاد الرقمي العراقي">
     <i class="glow big"></i>
     <p class="back-s">الاقتصاد الرقمي<br><em>نحو اقتصاد الذكاء الاصطناعي</em></p>
     <p class="back-k" dir="ltr">IRAQI DIGITAL ECONOMY FORUM · 3RD EDITION · BAGHDAD 2026</p>
